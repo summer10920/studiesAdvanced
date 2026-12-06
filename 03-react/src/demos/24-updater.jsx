@@ -4,8 +4,8 @@ export default function UpdaterDemo() {
   const [count, setCount] = useState(0);
 
   const onAdd = () => {
-    setCount((value) => value + 1);
-    setCount((value) => value + 1);
+    setCount((v) => v + 1); // 幫我根據當前 val + 1，下一次 render 才會更新
+    setCount((value) => value + 1); // 幫我根據當前 val + 1，下一次 render 才會更新
     console.log(count);
   };
 

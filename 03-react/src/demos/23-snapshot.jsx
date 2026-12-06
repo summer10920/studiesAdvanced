@@ -1,11 +1,12 @@
 import { useState } from 'react';
 
 export default function SnapshotDemo() {
+  console.log('SnapshotDemo render');
   const [count, setCount] = useState(0);
 
   const onAdd = () => {
-    setCount(count + 1);
-    setCount(count + 1);
+    setCount(count + 1); // 幫我設定 1 等下一次 render 才會更新
+    setCount(count + 1); // 幫我設定 1 等下一次 render 才會更新
     console.log(count);
   };
 

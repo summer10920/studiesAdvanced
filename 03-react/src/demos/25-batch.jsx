@@ -1,6 +1,8 @@
 import { useState } from 'react';
 
 export default function BatchDemo() {
+  console.log('BatchDemo render');
+
   const [name, setName] = useState('台北城市漫遊');
   const [count, setCount] = useState(1);
 
