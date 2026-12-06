@@ -1,5 +1,9 @@
 export default function EarlyDemo() {
-  const product = null;
+  // const product = null;
+  const product = {
+    title: '台北城市漫遊',
+    price: 12800,
+  };
 
   if (!product) {
     return <p>尚未選擇行程。</p>;

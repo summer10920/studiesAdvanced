@@ -1,3 +1,11 @@
+/**
+ * ?? 特性是 OR嗎
+ * 也就 or 的觀念, 但是只考慮 null, undefined
+ * 視為空值需要看??後者進行回傳
+ * false ?? 3
+ *
+ */
+
 export default function NullishDemo() {
   const price = 0;
 

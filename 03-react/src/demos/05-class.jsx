@@ -1,8 +1,11 @@
+import './05-custom.css';
+
 export default function ClassDemo() {
   const active = true;
-  const buttonClass = active
-    ? 'rounded bg-teal-800 px-3 py-1 text-white'
-    : 'rounded bg-stone-200 px-3 py-1';
+  const buttonClass = active ? 'loki-button' : 'rounded bg-stone-200 px-3 py-1';
+  // const buttonClass = active
+  //   ? 'rounded bg-teal-800 px-3 py-1 text-white'
+  //   : 'rounded bg-stone-200 px-3 py-1';
 
   return (
     <section>
