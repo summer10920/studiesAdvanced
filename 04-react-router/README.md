@@ -15,4 +15,4 @@ pnpm build
 
 回家作業的起始檔是 `homework.html`、`src/homework/main.jsx` 與 `src/homework/data.js`，用雜湊路由，開發伺服器啟動後打開 `/homework.html`。
 
-`pnpm lint` 會報 `src/demos/52-lint.jsx` 與 `61-derive.jsx` 兩處，那是從 `03-react` 帶過來、講義刻意示範的寫法，不是錯誤。
+`pnpm lint` 會報 `src/demos/51-loop.jsx`、`52-lint.jsx` 與 `61-derive.jsx` 三處，那是從 `03-react` 帶過來、講義刻意示範的寫法，不是錯誤。
