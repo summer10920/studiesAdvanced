@@ -10,12 +10,16 @@ export default function PostDemo() {
         {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ title: '新行程', body: '台北城市漫遊', userId: 1 }),
+          body: JSON.stringify({
+            title: '新行程',
+            body: '台北城市漫遊',
+            userId: 1,
+          }),
         },
       );
       if (!response.ok) throw new Error(String(response.status));
       const created = await response.json();
-      setMessage(response.status + ' id ' + created.id);
+      setMessage('statua Code:' + response.status + ', id:' + created.id);
     } catch (error) {
       setMessage(error.message);
     }

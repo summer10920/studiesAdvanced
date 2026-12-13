@@ -5,7 +5,7 @@ export default function LintDemo() {
 
   useEffect(() => {
     console.log('次數', count);
-  }, []);
+  }, [count]);
 
   return (
     <section>

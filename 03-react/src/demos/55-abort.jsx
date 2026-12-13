@@ -5,12 +5,12 @@ export default function AbortDemo() {
   const [items, setItems] = useState([]);
 
   useEffect(() => {
-    const controller = new AbortController();
+    const controller = new AbortController(); // 建立一個資源盒
 
     const load = async () => {
       try {
         const response = await fetch('/data/items.json', {
-          signal: controller.signal,
+          signal: controller.signal, // 綁定資源盒
         });
         if (!response.ok) throw new Error(String(response.status));
         setItems(await response.json());
@@ -23,7 +23,7 @@ export default function AbortDemo() {
     };
 
     load();
-    return () => controller.abort();
+    return () => controller.abort(); // 當元件銷毀時，拋棄 api 資源盒
   }, []);
 
   if (status === 'loading') return <p>載入中</p>;

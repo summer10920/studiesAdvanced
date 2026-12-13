@@ -7,8 +7,6 @@ export default function UseIdDemo() {
   const [name, setName] = useState('');
   const [price, setPrice] = useState('');
 
-  console.log(nameId, priceId, hintId);
-
   return (
     <form className="grid max-w-sm gap-3">
       <div>
