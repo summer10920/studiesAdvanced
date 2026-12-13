@@ -6,6 +6,7 @@ export default function CheckDemo() {
   return (
     <section>
       <label className="flex gap-2">
+        {/* <input type="checkbox" checked={false} /> */}
         <input
           type="checkbox"
           checked={gift}

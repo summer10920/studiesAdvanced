@@ -36,7 +36,7 @@ export default function KeyDemo() {
       </button>
       <ul className="mt-3 grid gap-2">
         {rows.map((item) => (
-          <Row key={item.id} label={item.label} />
+          <Row key={item.label} label={item.label} />
         ))}
       </ul>
     </section>

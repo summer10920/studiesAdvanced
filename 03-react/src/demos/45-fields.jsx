@@ -20,7 +20,7 @@ export default function FieldsDemo() {
       <input
         name="price"
         value={form.price}
-        onChange={handleChange}
+        onChange={(event)=>handleChange(event)}
         placeholder="價格"
         className="rounded border px-2 py-1"
       />

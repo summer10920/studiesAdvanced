@@ -9,7 +9,9 @@ export default function NestedDemo() {
   const onMove = () => {
     setProfile((current) => ({
       ...current,
+      // address: { city: '台南', street: '中山路' },
       address: { ...current.address, city: '台南' },
+      // name: '小美',
     }));
   };
 

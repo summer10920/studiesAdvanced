@@ -4,6 +4,8 @@ export default function TargetDemo() {
   const [info, setInfo] = useState('尚未點');
 
   const handleClick = (event) => {
+    console.log(event);
+    event.preventDefault(); // 取消預設動作
     setInfo(
       `type：${event.type}，target：${event.target.tagName}，currentTarget：${event.currentTarget.tagName}`,
     );

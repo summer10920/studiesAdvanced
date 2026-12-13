@@ -9,6 +9,7 @@ const initial = [
 export default function RemoveDemo() {
   const [items, setItems] = useState(initial);
 
+  // 透過 filter() 來篩選出不符合條件的陣列元素，並回傳新的陣列，這樣就可以達到刪除的效果。
   const onRemove = (id) => {
     setItems((current) => current.filter((item) => item.id !== id));
   };
