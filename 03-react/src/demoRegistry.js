@@ -49,7 +49,9 @@ import D47 from './demos/47-useid.jsx';
 import D48 from './demos/48-effect.jsx';
 import D49 from './demos/49-deps.jsx';
 import D50 from './demos/50-timer.jsx';
+import D50b from './demos/50b-title.jsx';
 import D51 from './demos/51-loop.jsx';
+import D51b from './demos/51b-loop-fixed.jsx';
 import D52 from './demos/52-lint.jsx';
 import D52b from './demos/52b-lint-fixed.jsx';
 import D53 from './demos/53-load.jsx';
@@ -78,10 +80,15 @@ import D72 from './demos/72-default.jsx';
 import D72b from './demos/72b-use-context.jsx';
 import D73 from './demos/73-memo.jsx';
 import D73b from './demos/73b-memo-use.jsx';
+import D73c from './demos/73c-memo-compiler.jsx';
 import D74 from './demos/74-memo-component.jsx';
 import D74b from './demos/74b-memo-wrap.jsx';
+import D74c from './demos/74c-memo-compiler.jsx';
 import D75 from './demos/75-callback.jsx';
 import D75b from './demos/75b-callback-use.jsx';
+import D75c from './demos/75c-callback-compiler.jsx';
+import D75d from './demos/75d-compiler-shared.jsx';
+import D75e from './demos/75e-compiler-cache.jsx';
 import D76 from './demos/76-ref.jsx';
 import D76b from './demos/76b-ref-prop.jsx';
 import D76c from './demos/76c-ref-callback.jsx';
@@ -457,11 +464,25 @@ export const demos = [
     Component: D50,
   },
   {
+    id: '50b',
+    title: '清除函式（2）',
+    group: '10 Effect 與資料',
+    optional: false,
+    Component: D50b,
+  },
+  {
     id: '51',
     title: '無限迴圈',
     group: '10 Effect 與資料',
     optional: false,
     Component: D51,
+  },
+  {
+    id: '51b',
+    title: '無限迴圈（2）',
+    group: '10 Effect 與資料',
+    optional: false,
+    Component: D51b,
   },
   {
     id: '52',
@@ -660,6 +681,13 @@ export const demos = [
     Component: D73b,
   },
   {
+    id: '73c',
+    title: '開著編譯器時（不用 useMemo）',
+    group: '10 共用狀態',
+    optional: true,
+    Component: D73c,
+  },
+  {
     id: '74',
     title: '沒有使用 memo 時',
     group: '10 共用狀態',
@@ -674,6 +702,13 @@ export const demos = [
     Component: D74b,
   },
   {
+    id: '74c',
+    title: '開著編譯器時（不用 memo）',
+    group: '10 共用狀態',
+    optional: true,
+    Component: D74c,
+  },
+  {
     id: '75',
     title: '沒有使用 useCallback 時',
     group: '10 共用狀態',
@@ -686,6 +721,27 @@ export const demos = [
     group: '10 共用狀態',
     optional: true,
     Component: D75b,
+  },
+  {
+    id: '75c',
+    title: '開著編譯器時（不用 useCallback）',
+    group: '10 共用狀態',
+    optional: true,
+    Component: D75c,
+  },
+  {
+    id: '75d',
+    title: '編譯器不跨元件共用',
+    group: '10 共用狀態',
+    optional: true,
+    Component: D75d,
+  },
+  {
+    id: '75e',
+    title: '用模組快取共用結果',
+    group: '10 共用狀態',
+    optional: true,
+    Component: D75e,
   },
   {
     id: '76',
