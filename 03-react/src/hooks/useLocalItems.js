@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { getItems } from '../api/fake-api.js';
 
+// 開發自訂HOOK, 只是執行這個FN, 會固定拿特定資料與告知目前狀態
 export function useLocalItems() {
   const [status, setStatus] = useState('loading');
   const [items, setItems] = useState([]);

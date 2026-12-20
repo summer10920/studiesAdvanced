@@ -1,10 +1,14 @@
 import { useState } from 'react';
 
 // 沒有 'use no memo'，React Compiler 開著。評語的計算沒有包 useMemo，只是一般的函式呼叫。
-function getLabel(star) {
+// function getLabel(count) {
+//   console.log('計算中');
+//   return count >= 4 ? '值得推薦' : '普通';
+// }
+const getLabel = (count) => {
   console.log('計算中');
-  return star >= 4 ? '值得推薦' : '普通';
-}
+  return count >= 4 ? '值得推薦' : '普通';
+};
 
 export default function MemoCompilerDemo() {
   const [text, setText] = useState('');

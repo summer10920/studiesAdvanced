@@ -11,7 +11,7 @@ const emptyForm = { title: '', place: '', days: '', price: '' };
 
 export default function ItemsDemo() {
   // 清單、表單、正在編輯的 id、載入訊息
-  const [items, setItems] = useState([]);
+  const [items, setItems] = useState([]); // 卡片清單，初始時透過 useEffect 更新
   const [message, setMessage] = useState('載入中');
   const [ready, setReady] = useState(false);
   const [form, setForm] = useState(emptyForm);
@@ -59,6 +59,8 @@ export default function ItemsDemo() {
   const onDelete = async (id) => {
     try {
       await deleteItem(id);
+
+
       setItems((current) => current.filter((item) => item.id !== id));
       if (editingId === id) onNew();
       setMessage('');
@@ -69,8 +71,8 @@ export default function ItemsDemo() {
 
   // 送出：新增或更新；成功後改本機清單並清表單
   const onSubmit = async (event) => {
-    event.preventDefault();
-    const id = editingId;
+    event.preventDefault(); // 取消預設行為，避免 action 加載網頁
+    const id = editingId; // 新增的 id 時值為 null
     const fields = {
       title: form.title,
       place: form.place,
@@ -79,12 +81,16 @@ export default function ItemsDemo() {
     };
     try {
       if (id === null) {
+        // 走新增方式
+        await createItem(fields);
+
         // 練習服務不會真的存，回的編號不可靠，本機清單自己算下一個編號
         const nextId = Math.max(0, ...items.map((item) => item.id)) + 1;
-        await createItem(fields);
         setItems((current) => [...current, { ...fields, id: nextId }]);
       } else {
+        // 走修改方式
         await updateItem(id, { ...fields, id });
+
         setItems((current) =>
           current.map((item) => (item.id === id ? { ...fields, id } : item)),
         );

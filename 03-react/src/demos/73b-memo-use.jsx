@@ -6,6 +6,7 @@ import { useMemo, useState } from 'react';
 export default function MemoUseDemo() {
   const [text, setText] = useState('');
   const [star, setStar] = useState(5);
+
   const label = useMemo(() => {
     console.log('計算中');
     return star >= 4 ? '值得推薦' : '普通';

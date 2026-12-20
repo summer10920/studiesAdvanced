@@ -2,6 +2,7 @@ import { createContext, use, useState } from 'react';
 
 const ThemeContext = createContext('淺色');
 
+// 使用 context 的下層
 function ThemeLabel({ show }) {
   if (!show) return <p>沒有顯示主題</p>;
   const theme = use(ThemeContext);

@@ -1,7 +1,8 @@
 import { createContext, useContext, useState } from 'react';
 
-const ThemeContext = createContext('淺色');
+const ThemeContext = createContext('未指定');
 
+// 使用 context 的下層
 function Banner() {
   const theme = useContext(ThemeContext);
   return <p>主題 {theme}</p>;
@@ -28,6 +29,7 @@ export default function ContextDemo() {
 
   return (
     <ThemeContext value={theme}>
+      <p>{theme}</p>
       <section className="grid gap-3">
         <button
           type="button"

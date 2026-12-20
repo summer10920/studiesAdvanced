@@ -6,6 +6,7 @@ const readJson = async (response) => {
 };
 
 export const getItems = async (signal) => {
+  await new Promise((resolve) => setTimeout(resolve, 2000)); // 模擬慢 2 秒才處理
   const response = await fetch('/data/items.json', { signal });
   return readJson(response);
 };
